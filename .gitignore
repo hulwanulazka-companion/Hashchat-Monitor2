@@ -1,0 +1,7 @@
+/.credentials.json
+/.web-auth.json
+/config.json
+/data/
+/.agent-tmp/
+/logs/
+.DS_Store

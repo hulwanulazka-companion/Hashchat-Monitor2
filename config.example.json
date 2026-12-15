@@ -1,0 +1,11 @@
+{
+  "instance": "NAMA-INSTANCE",
+  "data_dir": "data",
+  "groups_file": "monitored-groups.json",
+  "credential_file": ".credentials.json",
+  "attachments": true,
+  "target_sender_id": null,
+  "roster": [],
+  "history_page_size": 50,
+  "history_max_pages_per_group": 200
+}
