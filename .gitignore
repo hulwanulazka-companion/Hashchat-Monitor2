@@ -4,4 +4,5 @@
 /data/
 /.agent-tmp/
 /logs/
+/weekly/
 .DS_Store
